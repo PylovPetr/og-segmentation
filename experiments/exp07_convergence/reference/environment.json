@@ -1,0 +1,51 @@
+{
+ "date": "2026-10-23T03:34:33",
+ "python": "3.11.1",
+ "platform": "macOS-26.6.2-arm64-arm-64bit",
+ "machine": "arm64",
+ "numpy": "2.4.6",
+ "scipy": "1.17.1",
+ "numba": "0.68.0",
+ "version": "2026-10-23b",
+ "args": {
+  "acdc": "$OG_DATA_ROOT/ACDC",
+  "out": "results7",
+  "workers": 4,
+  "max_cases": 0,
+  "e4_max_cases": 40,
+  "quick": false
+ },
+ "config": {
+  "eps": 0.001,
+  "lam_gr": 0.5,
+  "lam_con": 1.0,
+  "theta0": 0.025,
+  "thetaU": 0.075,
+  "thetaq": 0.05,
+  "tauP": 0.9,
+  "tauU": 0.1,
+  "tauR": 0.1,
+  "Nmax": 100,
+  "deltaE": 1e-05,
+  "deltaL": 0.0005,
+  "sigma_P": 0.3,
+  "mu_U": 1.0,
+  "n_rep": 3,
+  "e4_noise": [
+   0.01,
+   0.05,
+   0.1
+  ],
+  "e4_shift": [
+   0.1,
+   0.3,
+   0.5
+  ],
+  "e4_traj_mult": [
+   0.5,
+   2.0,
+   10.0
+  ],
+  "n_check_dE": 30
+ }
+}

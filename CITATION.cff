@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the preprint."
+title: "Operator-graph segmentation: experiments"
+authors:
+  - family-names: Pylov
+    given-names: Petr A.
+    affiliation: "T. F. Gorbachev Kuzbass State Technical University"
+preferred-citation:
+  type: article
+  title: "Anatomical relation graphs and certified relaxation for structure-consistent multi-class segmentation of tomographic images"
+  authors:
+    - family-names: Pylov
+      given-names: Petr A.
+  year: 2026
+  journal: "arXiv"
